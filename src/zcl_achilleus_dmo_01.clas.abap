@@ -13,17 +13,13 @@ ENDCLASS.
 
 
 CLASS zcl_achilleus_dmo_01 IMPLEMENTATION.
-
-
   METHOD if_oo_adt_classrun~main.
+    DATA bookings TYPE TABLE OF /dmo/C_Booking_Approver_M.
 
-  DATA travels type table of /dmo/I_Travel_D.
+    SELECT FROM /DMO/C_Booking_Approver_M
+      FIELDS *
+      INTO TABLE @bookings.
 
-  select from /DMO/I_Travel_D
-    fields *
-    into table @travels.
-
-    out->write( travels ).
-
+    out->write( bookings ).
   ENDMETHOD.
 ENDCLASS.
