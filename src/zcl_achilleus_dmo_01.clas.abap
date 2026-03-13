@@ -14,12 +14,14 @@ ENDCLASS.
 
 CLASS zcl_achilleus_dmo_01 IMPLEMENTATION.
   METHOD if_oo_adt_classrun~main.
-    DATA bookings TYPE TABLE OF /dmo/C_Booking_Approver_M.
 
-    SELECT FROM /DMO/C_Booking_Approver_M
-      FIELDS *
-      INTO TABLE @bookings.
+  DATA customers TYPE TABLE OF ZACHILLEUS_FlightKPIs.
 
-    out->write( bookings ).
+  SELECT FROM ZACHILLEUS_FlightKPIs( p_city = 'Walldorf' )
+    FIELDS *
+    INTO TABLE @customers.
+
+    out->write( customers ).
+
   ENDMETHOD.
 ENDCLASS.
