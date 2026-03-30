@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_99CARRIER'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_99CARRIER'
+  }
+}
+define service ZUI_CARRIER_O4 provider contracts odata_v4_ui {
+  expose ZC_99CARRIER;
+}

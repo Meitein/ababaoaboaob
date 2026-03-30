@@ -1,0 +1,49 @@
+managed implementation in class ZBP_R_99CARRIER unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_99CARRIER alias Zr99carrier
+persistent table Z99_CARRIER
+extensible
+draft table Z99CARRIER_D
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   CarrierID;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   CarrierID;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for Z99_CARRIER corresponding extensible
+  {
+    CarrierID = CARRIER_ID;
+    Name = NAME;
+    CurrencyCode = CURRENCY_CODE;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}

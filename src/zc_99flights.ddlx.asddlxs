@@ -1,0 +1,92 @@
+@Metadata.layer: #CORE
+
+@UI.headerInfo: {
+  typeName: 'Flug',
+  typeNamePlural: 'Flüge',
+  title: { type: #STANDARD, value: 'CarrierID' },
+  description: { type: #STANDARD, value: 'ConnectionID' }
+}
+
+@UI.presentationVariant: [{
+  sortOrder: [
+    { by: 'FlightDate', direction: #ASC },
+    { by: 'CarrierID', direction: #ASC }
+  ]
+}]
+
+annotate view ZC_99FLIGHTS with
+{
+
+  @UI.facet: [
+    {
+      label: 'Allgemeine Informationen',
+      id: 'GeneralInfo',
+      purpose: #STANDARD,
+      position: 10,
+      type: #IDENTIFICATION_REFERENCE
+    }
+  ]
+
+  @UI.hidden: true
+  FlightID;
+
+  @EndUserText.label: 'Fluggesellschaft'
+  @UI.identification: [{ position: 10 }]
+  @UI.lineItem: [{ position: 10 }]
+  @UI.selectionField: [{ position: 10 }]
+  CarrierID;
+
+  @EndUserText.label: 'Verbindung'
+  @UI.identification: [{ position: 20 }]
+  @UI.lineItem: [{ position: 20 }]
+  @UI.selectionField: [{ position: 20 }]
+  ConnectionID;
+
+  @EndUserText.label: 'Flugdatum'
+  @UI.identification: [{ position: 30 }]
+  @UI.lineItem: [{ position: 30 }]
+  @UI.selectionField: [{ position: 30 }]
+  FlightDate;
+
+  @EndUserText.label: 'Preis'
+  @UI.identification: [{ position: 40 }]
+  @UI.lineItem: [{ position: 40 }]
+  Price;
+
+  @EndUserText.label: 'Währung'
+  @UI.identification: [{ position: 50 }]
+  @UI.lineItem: [{ position: 50 }]
+  CurrencyCode;
+
+  @EndUserText.label: 'Flugzeugtyp'
+  @UI.identification: [{ position: 60 }]
+  @UI.lineItem: [{ position: 60 }]
+  @UI.selectionField: [{ position: 40 }]
+  PlaneTypeID;
+
+  @EndUserText.label: 'Max. Sitze'
+  @UI.identification: [{ position: 70 }]
+  @UI.lineItem: [{ position: 70 }]
+  SeatsMax;
+
+  @EndUserText.label: 'Besetzte Sitze'
+  @UI.identification: [{ position: 80 }]
+  @UI.lineItem: [{ position: 80 }]
+  SeatsOccupied;
+
+  @UI.hidden: true
+  CreatedBy;
+
+  @UI.hidden: true
+  CreatedAt;
+
+  @UI.hidden: true
+  LastChangedBy;
+
+  @UI.hidden: true
+  LastChangedAt;
+
+  @UI.hidden: true
+  LocalLastChangedAt;
+
+}

@@ -1,0 +1,265 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'CarrierID'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'CarrierID'
+annotate view ZC_99CONNECTIONS with
+{
+  @EndUserText.label: 'CarrierID'
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'CarrierID'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'CarrierID'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  CarrierID;
+  
+  @EndUserText.label: 'ConnectionID'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'ConnectionID'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'ConnectionID'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  ConnectionID;
+  
+  @EndUserText.label: 'AirportFromID'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'AirportFromID'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'AirportFromID'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  AirportFromID;
+  
+  @EndUserText.label: 'AirportToID'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'AirportToID'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'AirportToID'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  AirportToID;
+  
+  @EndUserText.label: 'CityFrom'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'CityFrom'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'CityFrom'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  CityFrom;
+  
+  @EndUserText.label: 'CityTo'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'CityTo'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'CityTo'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  CityTo;
+  
+  @EndUserText.label: 'CountryFrom'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'CountryFrom'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'CountryFrom'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  CountryFrom;
+  
+  @EndUserText.label: 'CountryTo'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'CountryTo'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'CountryTo'
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  CountryTo;
+  
+  @EndUserText.label: 'DepartureTime'
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'DepartureTime'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: 'DepartureTime'
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  DepartureTime;
+  
+  @EndUserText.label: 'ArrivalTime'
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'ArrivalTime'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: 'ArrivalTime'
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  ArrivalTime;
+  
+  @EndUserText.label: 'FlightDuration'
+  @UI.identification: [ {
+    position: 110 , 
+    label: 'FlightDuration'
+  } ]
+  @UI.lineItem: [ {
+    position: 110 , 
+    label: 'FlightDuration'
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  FlightDuration;
+  
+  @EndUserText.label: 'Distance'
+  @UI.identification: [ {
+    position: 120 , 
+    label: 'Distance'
+  } ]
+  @UI.lineItem: [ {
+    position: 120 , 
+    label: 'Distance'
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  Distance;
+  
+  @EndUserText.label: 'DistanceUnit'
+  @UI.identification: [ {
+    position: 130 , 
+    label: 'DistanceUnit'
+  } ]
+  @UI.lineItem: [ {
+    position: 130 , 
+    label: 'DistanceUnit'
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  DistanceUnit;
+  
+  @UI.identification: [ {
+    position: 140 
+  } ]
+  @UI.lineItem: [ {
+    position: 140 
+  } ]
+  @UI.selectionField: [ {
+    position: 140 
+  } ]
+  CreatedBy;
+  
+  @UI.identification: [ {
+    position: 150 
+  } ]
+  @UI.lineItem: [ {
+    position: 150 
+  } ]
+  @UI.selectionField: [ {
+    position: 150 
+  } ]
+  CreatedAt;
+  
+  @UI.identification: [ {
+    position: 160 
+  } ]
+  @UI.lineItem: [ {
+    position: 160 
+  } ]
+  @UI.selectionField: [ {
+    position: 160 
+  } ]
+  LastChangedBy;
+  
+  @UI.identification: [ {
+    position: 170 
+  } ]
+  @UI.lineItem: [ {
+    position: 170 
+  } ]
+  @UI.selectionField: [ {
+    position: 170 
+  } ]
+  LastChangedAt;
+  
+  @UI.identification: [ {
+    position: 180 
+  } ]
+  @UI.lineItem: [ {
+    position: 180 
+  } ]
+  @UI.selectionField: [ {
+    position: 180 
+  } ]
+  LocalLastChangedAt;
+  
+  @EndUserText.label: '_BaseEntity'
+  @UI.identification: [ {
+    position: 190 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.lineItem: [ {
+    position: 190 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.selectionField: [ {
+    position: 190 
+  } ]
+  _BaseEntity;
+}

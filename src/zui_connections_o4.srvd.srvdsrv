@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_99CONNECTIONS'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_99CONNECTIONS'
+  }
+}
+define service ZUI_CONNECTIONS_O4 provider contracts odata_v4_ui {
+  expose ZC_99CONNECTIONS;
+}

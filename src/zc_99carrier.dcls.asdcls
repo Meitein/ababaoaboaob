@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_99CARRIER'
+@MappingRole: true
+define role ZC_99CARRIER {
+  grant select on ZC_99CARRIER
+  where INHERITING CONDITIONS FROM ENTITY ZR_99CARRIER REPLACING { ROOT WITH _BaseEntity };
+}

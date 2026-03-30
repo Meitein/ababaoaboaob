@@ -1,0 +1,61 @@
+managed implementation in class ZBP_R_99CONNECTIONS unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_99CONNECTIONS alias Zr99connections
+persistent table Z99_CONNECTIONS
+extensible
+draft table Z99CONNECTIONS_D
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   CarrierID,
+   ConnectionID;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   LastChangedBy,
+   LastChangedAt,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   CarrierID,
+   ConnectionID;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for Z99_CONNECTIONS corresponding extensible
+  {
+    CarrierID = CARRIER_ID;
+    ConnectionID = CONNECTION_ID;
+    AirportFromID = AIRPORT_FROM_ID;
+    AirportToID = AIRPORT_TO_ID;
+    CityFrom = CITY_FROM;
+    CityTo = CITY_TO;
+    CountryFrom = COUNTRY_FROM;
+    CountryTo = COUNTRY_TO;
+    DepartureTime = DEPARTURE_TIME;
+    ArrivalTime = ARRIVAL_TIME;
+    FlightDuration = FLIGHT_DURATION;
+    Distance = DISTANCE;
+    DistanceUnit = DISTANCE_UNIT;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    LastChangedBy = LAST_CHANGED_BY;
+    LastChangedAt = LAST_CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}
